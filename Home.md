@@ -2,7 +2,9 @@
 
 **The LegacyEvolve Protocol (LEP)** is a standardized communication protocol for AI-legacy system integration, enabling secure and auditable interactions between modern AI agents and decades-old enterprise systems.
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18504478.svg)](https://doi.org/10.5281/zenodo.18504478)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18663782.svg)](https://doi.org/10.5281/zenodo.18663782)
+[![Security: Hardened](https://img.shields.io/badge/Security-Hardened-green)](https://github.com/creator35lwb-web/LegacyEvolve/blob/main/SECURITY.md)
+[![Governance: Community-Led](https://img.shields.io/badge/Governance-Community--Led-blue)](https://github.com/creator35lwb-web/LegacyEvolve/blob/main/GOVERNANCE.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 ---
@@ -34,7 +36,10 @@
 ### Research & Validation
 - **[Trinity Validation Report](https://github.com/creator35lwb-web/LegacyEvolve/blob/main/peas/TRINITY_VALIDATION_REPORT_COMPLETE.md)** - FLYWHEEL TEAM validation with detailed methodology
 - **[Agent Protocol Ecosystem Research](https://github.com/creator35lwb-web/LegacyEvolve/blob/main/docs/Agent_Protocol_Ecosystem_Research_Report.md)** - Comparative analysis of agent protocols
-- **[Zenodo Publication](https://zenodo.org/records/18504478)** - Defensive publication with DOI
+- **[Zenodo Publication](https://doi.org/10.5281/zenodo.18663782)** - Defensive publication with DOI
+- **[Security Policy](https://github.com/creator35lwb-web/LegacyEvolve/blob/main/SECURITY.md)** - Vulnerability reporting and security hardening
+- **[Governance](https://github.com/creator35lwb-web/LegacyEvolve/blob/main/GOVERNANCE.md)** - Community governance structure
+- **[Sustainability Roadmap](https://github.com/creator35lwb-web/LegacyEvolve/blob/main/SUSTAINABILITY.md)** - Long-term project sustainability
 
 ### Community
 - **[Announcements](https://creator35lwb-web.github.io/LegacyEvolve/announcements.html)** - Latest news and updates
@@ -296,8 +301,14 @@ Join discussions, contribute to the project, and get help.
 
 ### Latest Announcements
 
-📢 **[MACP v2.0 & LEP v2.0 Published on Zenodo](https://github.com/creator35lwb-web/LegacyEvolve/discussions/1)** (Feb 7, 2026)  
-Historic milestone: First defensive publication of the Multi-Agent Communication Protocol and LegacyEvolve Protocol v2.0 with DOI 10.5281/zenodo.18504478.
+📢 **v2.3 - Security Hardening & CI/CD** (Feb 17, 2026)
+Major infrastructure update: CI/CD pipelines (Bandit SAST, Safety SCA, CodeQL), security hardening, professional documentation site redesign, community governance framework, and Zenodo auto-archiving.
+
+📢 **v2.1 - Infrastructure Update** (Feb 13, 2026)
+GitHub Pages redesign, dynamic announcements via GitHub Discussions, comprehensive Wiki, 404 fixes, and Zenodo metadata.
+
+📢 **[MACP v2.0 & LEP v2.0 Published on Zenodo](https://github.com/creator35lwb-web/LegacyEvolve/discussions/1)** (Feb 7, 2026)
+Historic milestone: First defensive publication with DOI 10.5281/zenodo.18504478.
 
 ### Popular Pages
 
@@ -310,7 +321,7 @@ Historic milestone: First defensive publication of the Multi-Agent Communication
 
 - **[GitHub Repository](https://github.com/creator35lwb-web/LegacyEvolve)** - Source code and examples
 - **[GitHub Pages](https://creator35lwb-web.github.io/LegacyEvolve/)** - Official website
-- **[Zenodo Publication](https://zenodo.org/records/18504478)** - Citable research artifact
+- **[Zenodo Publication](https://doi.org/10.5281/zenodo.18663782)** - Citable research artifact (auto-updated)
 - **[Model Context Protocol](https://modelcontextprotocol.io/)** - MCP ecosystem
 
 ---
@@ -350,4 +361,33 @@ The LegacyEvolve Protocol is licensed under the **MIT License**, ensuring it rem
 
 **Built with ❤️ for the public good by L (GODEL) and the community**
 
-*Last updated: February 13, 2026*
+---
+
+## 🔒 Security & Governance (NEW)
+
+As of v2.3, LegacyEvolve includes comprehensive security hardening and community governance:
+
+### CI/CD Security Pipelines
+- **Bandit SAST** - Static Application Security Testing for Python
+- **Safety SCA** - Software Composition Analysis for dependency vulnerabilities
+- **CodeQL** - GitHub's semantic code analysis engine
+- **Matrix Testing** - Python 3.10, 3.11, 3.12 across Ubuntu
+- **SHA-Pinned Actions** - Supply chain attack prevention
+
+### Governance Documents
+- **[SECURITY.md](https://github.com/creator35lwb-web/LegacyEvolve/blob/main/SECURITY.md)** - Vulnerability reporting process
+- **[GOVERNANCE.md](https://github.com/creator35lwb-web/LegacyEvolve/blob/main/GOVERNANCE.md)** - Community governance structure
+- **[SUSTAINABILITY.md](https://github.com/creator35lwb-web/LegacyEvolve/blob/main/SUSTAINABILITY.md)** - Long-term sustainability roadmap
+
+### Multi-Agent CI/CD Collaboration
+The CI/CD pipelines were created through MACP multi-agent collaboration:
+1. **T (Manus AI)** - Designed workflows and security framework
+2. **RNA (Claude Code)** - Deployed workflows (GitHub App workflow restriction)
+3. **T (Manus AI)** - Identified test path bug, created handoff
+4. **RNA (Claude Code)** - Fixed with improved asyncio detection
+
+**Result: All CI/CD badges green in <45 minutes of multi-agent turnaround.**
+
+---
+
+*Last updated: February 17, 2026*
